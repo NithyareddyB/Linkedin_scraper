@@ -13,9 +13,13 @@ company_name = input("Enter company name: ")
 num_profiles = int(input("Enter number of profiles required: "))
 
 roles = [
-    "Project Manager",
-    "Talent Acquisition Specialist",
-    "HR"
+    "CEO",
+    "CTO",
+    "COO",
+    "CFO",
+    "VP",
+    "Director",
+    "Senior Manager"
 ]
 
 # 🔹 SQLITE SETUP
